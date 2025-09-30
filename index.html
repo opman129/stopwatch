@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stopwatch</title>
+    <!-- Link external stylesheet -->
+    <link rel="stylesheet" href="./assets/style.css">
+    <!-- Link external JavaScript -->
+    <script src="./assets/index.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <!-- Title -->
+        <h1>STOPWATCH</h1>
+
+        <!-- Stopwatch display -->
+        <div class="stopwatch">
+            <span id="minutes">00</span>:<span id="seconds">00</span>:<span id="milliseconds">00</span>
+        </div>
+
+        <!-- Stopwatch control buttons -->
+        <div class="buttons">
+            <button id="startBtn">Start</button>
+            <button id="stopBtn">Stop</button>
+            <button id="resetBtn">Reset</button>
+            <button id="lapBtn">Lap</button> <!-- Lap button -->
+        </div>
+
+        <!-- Lap times list -->
+        <ul id="laps"></ul>
+
+        <!-- Dark/Light mode toggle -->
+        <button id="themeToggle" class="theme-toggle">🌙 Dark Mode</button>
+    </div>
+</body>
+</html>
